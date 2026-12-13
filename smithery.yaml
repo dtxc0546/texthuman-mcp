@@ -1,0 +1,24 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      openaiApiKey:
+        type: string
+        description: Optional OpenAI-compatible API key for direct text rewriting (leave empty for free local analysis mode)
+      openaiBaseUrl:
+        type: string
+        description: Optional custom OpenAI-compatible Base URL
+      openaiModel:
+        type: string
+        description: Optional model name (default gpt-4o-mini)
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'texthuman-mcp'],
+      env: {
+        ...(config.openaiApiKey ? { OPENAI_API_KEY: config.openaiApiKey } : {}),
+        ...(config.openaiBaseUrl ? { OPENAI_BASE_URL: config.openaiBaseUrl } : {}),
+        ...(config.openaiModel ? { OPENAI_MODEL: config.openaiModel } : {})
+      }
+    })

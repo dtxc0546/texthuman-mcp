@@ -1,0 +1,34 @@
+{
+  "name": "texthuman-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for analyzing AI-writing patterns (burstiness, lexical diversity, cliché density) and humanizing text — powered by TextHuman.org",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "texthuman-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-humanizer",
+    "text-humanizer",
+    "writing-analysis",
+    "burstiness",
+    "readability",
+    "texthuman"
+  ],
+  "homepage": "https://texthuman.org/",
+  "author": "TextHuman.org",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dtxc0546/texthuman-mcp.git"
+  }
+}
