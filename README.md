@@ -1,4 +1,6 @@
 # TextHuman MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dtxc0546-texthuman-mcp-b966db20/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dtxc0546-texthuman-mcp-b966db20)
+
 
 [![Website](https://img.shields.io/badge/Website-texthuman.org-2563eb)](https://texthuman.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
